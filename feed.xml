@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lion Alpha Research</title>
+    <link>https://lion-alpha.github.io/</link>
+    <atom:link href="https://lion-alpha.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Global-macro morning briefs and empirical research notes from Lion Alpha Research.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 21 Dec 2026 20:52:54 +0000</lastBuildDate>
+    <item>
+      <title>S&amp;P 500 Closes 1.1% Below Its 200-Day Average as the 10-Year Treasury Yield Hits 4.99%</title>
+      <link>https://lion-alpha.github.io/p/sp500-below-200d-10y-treasury-499-2026-12-21/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/sp500-below-200d-10y-treasury-499-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Daily Brief — 21 December 2026. S&amp;P 500 at 7,301.33 (-1.1% vs 200d), VIX 17.39, 10Y Treasury 4.99%, Lion Alpha Liquidity Index -0.26 (tight and falling). Includes full 20-page PDF report.</description>
+    </item>
+    <item>
+      <title>U.S. Credit Bifurcation 2026: CCC Spreads +469 bp While IG Holds Below 100 bp</title>
+      <link>https://lion-alpha.github.io/p/us-credit-bifurcation-2026-ccc-spreads-469bp/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/us-credit-bifurcation-2026-ccc-spreads-469bp/</guid>
+      <pubDate>Sun, 20 Dec 2026 18:59:00 +0000</pubDate>
+      <category>Research Note</category>
+      <description>ICE BofA CCC &amp; Lower OAS widened +469 bp to 13.54% in 2026 while Investment-Grade OAS held at 0.99% — 81.9% of the lower-tier widening occurred in H2.</description>
+    </item>
+    <item>
+      <title>Same 4.98% 10-Year Yield, Different Regime: Real Rates Drove +91 bp of 2026&#x27;s +80 bp Move</title>
+      <link>https://lion-alpha.github.io/p/same-4-98-10-year-yield-different-regime-real-rates-2026/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/same-4-98-10-year-yield-different-regime-real-rates-2026/</guid>
+      <pubDate>Sat, 19 Dec 2026 18:11:47 +0000</pubDate>
+      <category>Research Note</category>
+      <description>At 2.84%, the 10-year TIPS real yield sits 35 bp above its October 2023 level at the exact same 4.98% nominal yield — while 10-year breakeven inflation has fallen 11 bp year to date to 2.14%.</description>
+    </item>
+    <item>
+      <title>S&amp;P 500 Gains 3.33% on the Week as VIX Falls to 17.39</title>
+      <link>https://lion-alpha.github.io/p/s-p-500-gains-3-33-on-the-week-as-vix-falls-to-17-39/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/s-p-500-gains-3-33-on-the-week-as-vix-falls-to-17-39/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:26:38 +0000</pubDate>
+      <category>Weekly Analysis</category>
+      <description>In the week ended 18 December, the S&amp;P 500 closed at 7,301.33, the Nasdaq-100 rose 5.75%, Brent climbed 6.19% to $90.02, and the 10-year Treasury yield closed at 4.98%.</description>
+    </item>
+    <item>
+      <title>S&amp;P 500 Closes 5.4% Below Its 200-Day Average as VIX Holds at 1.36x Its 1-Year Median</title>
+      <link>https://lion-alpha.github.io/p/s-p-500-closes-5-4-below-its-200-day-average-as-vix-holds-at-1-36x-its-1-year-median/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/s-p-500-closes-5-4-below-its-200-day-average-as-vix-holds-at-1-36x-its-1-year-median/</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>At the 16 December close the S&amp;P 500 stood at 6,974.08 against a 200-day average of 7,375.43, and VIX at 23.77 against a 1-year median of 17.48.</description>
+    </item>
+    <item>
+      <title>S&amp;P 500 Closes 6.5% Below Its 200-Day Average as VIX Holds at 1.45x Its 1-Year Median</title>
+      <link>https://lion-alpha.github.io/p/s-p-500-closes-6-5-below-its-200-day-average-as-vix-holds-at-1-45x-its-1-year-median/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/s-p-500-closes-6-5-below-its-200-day-average-as-vix-holds-at-1-45x-its-1-year-median/</guid>
+      <pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>At the 15 December close the S&amp;P 500 stood at 6,893.46 against a 200-day average of 7,374.64, and VIX at 25.40 against a 1-year median of 17.46.</description>
+    </item>
+    <item>
+      <title>Congress Stock Trades: No New Filings After 10 December, 31 Purchases vs 19 Sales</title>
+      <link>https://lion-alpha.github.io/p/congress-stock-trades-no-new-filings-after-10-december-31-purchases-vs-19-sales/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/congress-stock-trades-no-new-filings-after-10-december-31-purchases-vs-19-sales/</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Members filed 14 reports with 50 listed-stock trades from 4 to 10 December, against 59 in the prior seven days. No filings newer than 10 December appear in this morning&#x27;s data.</description>
+    </item>
+    <item>
+      <title>Congress Stock Trades: Purchases Outnumber Sales 31 to 19</title>
+      <link>https://lion-alpha.github.io/p/congress-stock-trades-purchases-outnumber-sales-31-to-19/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/congress-stock-trades-purchases-outnumber-sales-31-to-19/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:31:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Members filed 14 reports with 50 listed-stock trades from 4 to 10 December, against 59 in the prior seven days. No filings newer than 10 December appear in this morning&#x27;s data.</description>
+    </item>
+    <item>
+      <title>2027 Wall Street Outlook: What 6 Firms Forecast for the S&amp;P 500, Fed and Yields</title>
+      <link>https://lion-alpha.github.io/p/2027-wall-street-outlook-what-6-firms-forecast-for-the-s-p-500-fed-and-yields/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/2027-wall-street-outlook-what-6-firms-forecast-for-the-s-p-500-fed-and-yields/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:24:00 +0000</pubDate>
+      <category>Research Note</category>
+      <description>The median end-2027 S&amp;P 500 forecast is 8,200, in a range of 7,800 to 8,700. We compile what six firms published, with dates, sources and the Fed path.</description>
+    </item>
+    <item>
+      <title>The Bull Case for US REITs After the Fed&#x27;s December Hike</title>
+      <link>https://lion-alpha.github.io/p/the-bull-case-for-us-reits-after-the-feds-december-hike/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/the-bull-case-for-us-reits-after-the-feds-december-hike/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:12:00 +0000</pubDate>
+      <category>Research Note</category>
+      <description>REITs have outpaced US stocks in 2026 even with the 10-year yield above 5%. We set out the bull case, the counterpoint and what would need to hold.</description>
+    </item>
+    <item>
+      <title>Claim vs data: when the Fed holds, does the 10-year yield fall?</title>
+      <link>https://lion-alpha.github.io/p/claim-vs-data-when-the-fed-holds-does-the-10-year-yield-fall/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/claim-vs-data-when-the-fed-holds-does-the-10-year-yield-fall/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Research Note</category>
+      <description>A popular claim says that when the Fed holds the short end, the long end falls. We tested 30 Fed holds since 1990, including the 6 pauses after a final hike, using Treasury yields from FRED and the US Treasury.</description>
+    </item>
+    <item>
+      <title>Congress Stock Trades: Purchases Outnumber Sales 27 to 15</title>
+      <link>https://lion-alpha.github.io/p/congress-stock-trades-purchases-outnumber-sales-27-to-15/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/congress-stock-trades-purchases-outnumber-sales-27-to-15/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:49:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Members filed 13 reports with 42 listed-stock trades from 3 to 9 December, against 49 in the prior seven days. No filings newer than 9 December appear in this morning&#x27;s data.</description>
+    </item>
+    <item>
+      <title>Claim vs data: S&amp;P 500 returns after the VIX closed above 35</title>
+      <link>https://lion-alpha.github.io/p/claim-vs-data-s-p-500-returns-after-the-vix-closed-above-35/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/claim-vs-data-s-p-500-returns-after-the-vix-closed-above-35/</guid>
+      <pubDate>Thu, 10 Dec 2026 23:42:00 +0000</pubDate>
+      <category>Research Note</category>
+      <description>A widely shared post said the S&amp;P 500 averaged +6.5% three months after a VIX close above 35 and +14.5% six months later. We rebuilt the calculation from Cboe and S&amp;P 500 daily closes since 1990, counting every qualifying day and counting each episode once.</description>
+    </item>
+    <item>
+      <title>Congress Stock Trades This Week: 27 Purchases vs 15 Sales</title>
+      <link>https://lion-alpha.github.io/p/congress-stock-trades-this-week-27-purchases-vs-15-sales/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/congress-stock-trades-this-week-27-purchases-vs-15-sales/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:36:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Members filed 13 reports with 42 listed-stock trades from 3 to 9 December, against 49 in the prior seven days. Maria Elvira Salazar&#x27;s House filing of 8 December accounts for 19 of the 27 purchases.</description>
+    </item>
+    <item>
+      <title>The World&#x27;s 20 Most Profitable Companies: $1.97 Trillion, 0% European</title>
+      <link>https://lion-alpha.github.io/p/worlds-20-most-profitable-companies/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/worlds-20-most-profitable-companies/</guid>
+      <pubDate>Wed, 09 Dec 2026 23:30:00 +0000</pubDate>
+      <category>Weekly Analysis</category>
+      <description>Profit is concentrated in AI and memory, the macro backdrop is tight, and we are starting a public model index to track the group every month.</description>
+    </item>
+    <item>
+      <title>Congress Stock Trades This Week: 55 Sales vs 5 Purchases</title>
+      <link>https://lion-alpha.github.io/p/congress-stock-trades-this-week-55-sales-vs-5-purchases/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/congress-stock-trades-this-week-55-sales-vs-5-purchases/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:17:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Members filed 12 reports with 60 listed-stock trades from 1 to 7 December, against 32 in the prior seven days. Two House reports filed on 7 December, by Daniel S. Goldman and Carol Miller, disclosed three sales and one purchase.</description>
+    </item>
+    <item>
+      <title>Rise &amp; Fall: Nokia — From €7 Billion in Profit to a €1.37 Share Price</title>
+      <link>https://lion-alpha.github.io/p/rise-fall-nokia/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/rise-fall-nokia/</guid>
+      <pubDate>Tue, 08 Dec 2026 23:11:00 +0000</pubDate>
+      <category>Rise &amp; Fall</category>
+      <description>How the world&#x27;s biggest phone maker lost its market, and what the numbers were saying along the way.</description>
+    </item>
+    <item>
+      <title>Congress stays sales-heavy: 52 sales vs 4 purchases in the week to 7 December</title>
+      <link>https://lion-alpha.github.io/p/congress-stays-sales-heavy-52-sales-vs-4-purchases-in-the-week-to-7-december/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/congress-stays-sales-heavy-52-sales-vs-4-purchases-in-the-week-to-7-december/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:06:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Members filed 10 reports with 56 listed-stock trades from 1 to 7 December, against 32 in the prior seven days. The only new filing, on 7 December, disclosed three Senate sales by Tommy Tuberville.</description>
+    </item>
+    <item>
+      <title>Small caps and repeat buys: where Congress&#x27;s edge disappears</title>
+      <link>https://lion-alpha.github.io/p/small-caps-and-repeat-buys-where-congresss-edge-disappears/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/small-caps-and-repeat-buys-where-congresss-edge-disappears/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:01:00 +0000</pubDate>
+      <category>Weekly Analysis</category>
+      <description>28 small-cap positions trail the S&amp;P 500 by 10.1 points on average. Repeat buys: +1.5 points, median -1.3.</description>
+    </item>
+    <item>
+      <title>Congress turns seller: 54 sales vs 5 purchases in the latest week</title>
+      <link>https://lion-alpha.github.io/p/two-house-members-account-for-208-of-the-217-congress-stock-trades-filed-after-45-days/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/two-house-members-account-for-208-of-the-217-congress-stock-trades-filed-after-45-days/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:59:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Members filed 59 listed-stock trades in the seven days to 4 December, against 196 the week before. Today&#x27;s Daily Brief also covers late filings, the growth and inflation vote, the FOMC, November CPI, and the Liquidity Index.</description>
+    </item>
+    <item>
+      <title>Nancy Pelosi isn&#x27;t Congress&#x27;s best stock picker in 2026</title>
+      <link>https://lion-alpha.github.io/p/nancy-pelosi-isnt-congresss-best-stock-picker-in-2026/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/nancy-pelosi-isnt-congresss-best-stock-picker-in-2026/</guid>
+      <pubDate>Sun, 06 Dec 2026 22:31:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Her household&#x27;s 8 disclosed stock buys trail the S&amp;P 500 by 9.7 points on average. Why the filing date changes the story.</description>
+    </item>
+    <item>
+      <title>217 of 1,650 Congress stock trades were filed after the 45-day mark</title>
+      <link>https://lion-alpha.github.io/p/217-of-1-650-congress-stock-trades-were-filed-after-the-45-day-mark/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/217-of-1-650-congress-stock-trades-were-filed-after-the-45-day-mark/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:16:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>Weekend brief: no new filings since Friday, so we measured the disclosure lag, the newest batch, and how the last 90 days of disclosed trades performed.</description>
+    </item>
+    <item>
+      <title>I tracked every stock Congress bought in 2026: 4,446 buys. Here&#x27;s who actually beat the market.</title>
+      <link>https://lion-alpha.github.io/p/i-tracked-1-244-stock-buys-by-house-members-in-2026-here-s-who-actually-beat-the-market/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/i-tracked-1-244-stock-buys-by-house-members-in-2026-here-s-who-actually-beat-the-market/</guid>
+      <pubDate>Sat, 05 Dec 2026 22:06:15 +0000</pubDate>
+      <category>Weekly Analysis</category>
+      <description>2026 Congress stock-buy leaderboard, measured against the S&amp;P 500 from the trade date and from the filing date.</description>
+    </item>
+  </channel>
+</rss>

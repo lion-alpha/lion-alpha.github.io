@@ -6,7 +6,15 @@
     <atom:link href="https://lion-alpha.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Global-macro morning briefs and empirical research notes from Lion Alpha Research.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:59:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:16:22 +0000</lastBuildDate>
+    <item>
+      <title>S&amp;P 500 Closes 0.1% Below Its 200-Day Average as Core PCE Reaches 3.41%</title>
+      <link>https://lion-alpha.github.io/p/sp-500-closes-0-1-below-200-day-average-core-pce-3-41-2026-12-24/</link>
+      <guid isPermaLink="true">https://lion-alpha.github.io/p/sp-500-closes-0-1-below-200-day-average-core-pce-3-41-2026-12-24/</guid>
+      <pubDate>Thu, 24 Dec 2026 07:15:00 +0000</pubDate>
+      <category>Daily Brief</category>
+      <description>November core PCE rises to 3.41% y/y while Q4 GDPNow drops to 0.8%, VIX falls to 15.68 (0.90x median), and the 10-year Treasury yield holds at 5.02%.</description>
+    </item>
     <item>
       <title>Interest Over Defense: The 2026 U.S. Fiscal Bill at 5% Yields</title>
       <link>https://lion-alpha.github.io/p/us-interest-bill-overtakes-defense-2026/</link>

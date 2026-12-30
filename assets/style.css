@@ -674,6 +674,17 @@ img { max-width: 100%; height: auto; display: block; }
 .footer-links li { margin-bottom: 8px; }
 .footer-links a { color: rgba(255,255,255,0.75); font-size: 0.9rem; }
 .footer-links a:hover { color: var(--gold); }
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 0 0 22px;
+  font-size: 0.9rem;
+}
+.footer-legal a { color: var(--gold); font-weight: 500; }
+.footer-legal a:hover, .legal-body a:hover { text-decoration: underline; }
+.legal-body a { text-decoration: underline; overflow-wrap: anywhere; }
+.legal-body .article-disclaimer-box { margin-bottom: 20px; }
 .footer-disclaimer {
   border-top: 1px solid rgba(255,255,255,0.12);
   padding-top: 20px;

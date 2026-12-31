@@ -736,3 +736,55 @@ img { max-width: 100%; height: auto; display: block; }
 .la-continue { margin: 14px 0 0; }
 .la-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 @media (max-width: 640px) { .la-box { padding: 22px 18px; } .la-bh-frame { height: 700px; } }
+/* Temporary partner-shop promotion */
+.la-partner-wrap { margin: 24px auto 28px; }
+.la-partner {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #f7f9fc;
+  border: 1px solid #dce3ee;
+  border-left: 4px solid #F5B800;
+  border-radius: 6px;
+  color: #0B1F3F;
+  font-family: 'Inter', sans-serif;
+}
+.la-partner-wrap[hidden] { display: none !important; }
+.la-partner-label {
+  flex: none;
+  background: #0B1F3F;
+  color: #F5B800;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.la-partner .la-partner-text { margin: 0; flex: 1; font-size: 0.86rem; line-height: 1.45; color: #0B1F3F; }
+.la-partner .la-partner-text a { color: #1B3A6B; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.la-partner .la-partner-cta {
+  flex: none;
+  background: #1B3A6B;
+  color: #fff;
+  padding: 6px 11px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.la-partner .la-partner-cta:hover { background: #0B1F3F; text-decoration: none; }
+.la-partner .la-partner-disclosure { flex: none; color: #526077; font-size: 0.7rem; text-decoration: underline; }
+@media (max-width: 760px) {
+  .la-partner-wrap { margin: 18px auto 24px; }
+  .la-partner { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 10px 12px; }
+  .la-partner-label { order: 1; }
+  .la-partner .la-partner-disclosure { order: 2; margin-left: auto; }
+  /* On mobile, the shop-name link in the text provides the same destination. */
+  .la-partner .la-partner-cta { display: none; }
+  .la-partner .la-partner-text { order: 4; flex: 0 0 100%; font-size: 0.82rem; line-height: 1.4; }
+}

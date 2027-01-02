@@ -6,7 +6,15 @@
     <atom:link href="https://lion-alpha.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Global-macro morning briefs and empirical research notes from Lion Alpha Research.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:28:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:08:39 +0000</lastBuildDate>
+    <item>
+      <title>S&amp;P 500 rises 6.14% in 2026 as the 10-year Treasury yield climbs 103bp</title>
+      <link>https://lion-alpha.com/p/yearly-note-2026/</link>
+      <guid isPermaLink="true">https://lion-alpha.com/p/yearly-note-2026/</guid>
+      <pubDate>Sat, 02 Jan 2027 11:08:39 +0000</pubDate>
+      <category>Yearly Note</category>
+      <description>U.S. equities, oil and the dollar ended 2026 higher, while the Fed raised the Fed funds rate twice in the second half of the year and growth ended the year decelerating.</description>
+    </item>
     <item>
       <title>S&amp;P 500 falls 5.04% in Q4 as growth slows and core inflation accelerates</title>
       <link>https://lion-alpha.com/p/quarterly-note-q4-2026/</link>
